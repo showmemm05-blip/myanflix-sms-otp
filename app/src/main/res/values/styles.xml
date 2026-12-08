@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MyanFlix SMS Gateway</string>
+    <style name="GatewayTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#12111B</item>
+        <item name="android:navigationBarColor">#12111B</item>
+        <item name="android:statusBarColor">#12111B</item>
+        <item name="android:colorAccent">#BAA6FF</item>
+    </style>
+</resources>
